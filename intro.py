@@ -1,0 +1,6 @@
+print("Welcome to python programming")
+print("This is an introductory script.")
+print(10*5)
+print(20/4)
+print(16+4)
+print(24-4)
